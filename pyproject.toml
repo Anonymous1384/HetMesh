@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "hetmesh"
+version = "0.1.0"
+requires-python = ">=3.10"
+dependencies = ["numpy>=1.24", "highspy>=1.16.1"]
+
+[project.optional-dependencies]
+dev = ["pytest>=7.0"]
+native = ["pybind11>=2.12", "cmake>=3.20"]
+torch = ["torch>=2.3"]
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["hetmesh*"]
+
+[tool.pytest.ini_options]
+markers = [
+    "cuda: requires a CUDA device",
+    "supa: requires a SUPA device",
+    "rdma: requires an RDMA fabric",
+]

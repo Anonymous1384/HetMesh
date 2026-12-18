@@ -1,0 +1,12 @@
+build/
+*.egg-info/
+__pycache__/
+.pytest_cache/
+*.so
+.venv/
+dist/
+.DS_Store
+*.py[cod]
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
